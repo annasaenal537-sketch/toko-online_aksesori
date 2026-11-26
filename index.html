@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANNA Accessories</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a class="logo" href="#home">ANNA<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Beranda</a>
+            <a href="#produk">Produk</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#kontak">Kontak</a>
+        </div>
+
+        <div class="nav-actions">
+            <button id="themeToggle">☼</button>
+            <button class="cart-button" id="cartButton">
+                Keranjang <span id="cartCount">0</span>
+            </button>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <!-- BERANDA -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">ACCESSORIES FOR YOUR EVERYDAY</p>
+
+            <h1>
+                Lengkapi gayamu.
+                <span>Tunjukkan versimu.</span>
+            </h1>
+
+            <p>
+                Temukan aksesoris pilihan yang praktis,
+                stylish, dan cocok untuk menemani aktivitasmu.
+            </p>
+
+            <a href="#produk" class="primary-btn">
+                Belanja Sekarang ↗
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="image/Accesorios de plata 925 minimalistas.jpg" alt="Koleksi aksesoris">
+            <div class="hero-tag">
+                NEW COLLECTION
+                <strong>2026</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUK -->
+    <section class="section" id="produk">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">PILIHAN TERBAIK</p>
+                <h2>Produk Pilihan</h2>
+            </div>
+
+            <p>Aksesoris favorit untuk kebutuhanmu.</p>
+        </div>
+
+        <div class="shop-tools">
+            <input type="search" id="searchInput"
+                   placeholder="Cari produk...">
+
+            <select id="categoryFilter">
+                <option value="semua">Semua kategori</option>
+                <option value="fashion">Fashion</option>
+                <option value="gadget">Aksesoris Gadget</option>
+                <option value="lainnya">Lainnya</option>
+            </select>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+            <article class="product-card"
+                data-name="Jam Tangan Klasik"
+                data-category="fashion"
+                data-price="125000">
+
+                <div class="product-photo">
+                    <img src="image/Jam✨.jpg"
+                         alt="Jam tangan">
+                </div>
+
+                <div class="product-info">
+                    <p class="category">FASHION</p>
+                    <h3>Jam Tangan Klasik</h3>
+
+                    <div class="product-bottom">
+                        <strong>Rp125.000</strong>
+                        <button class="add-btn" data-id="1">
+                            + Tambah
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card"
+                data-name="Kacamata Trendy"
+                data-category="fashion"
+                data-price="75000">
+
+                <div class="product-photo">
+                    <img src="image/download (3).jpg"
+                         alt="Kacamata">
+                </div>
+
+                <div class="product-info">
+                    <p class="category">FASHION</p>
+                    <h3>Kacamata Trendy</h3>
+
+                    <div class="product-bottom">
+                        <strong>Rp75.000</strong>
+                        <button class="add-btn" data-id="2">
+                            + Tambah
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card"
+                data-name="Tas Mini"
+                data-category="fashion"
+                data-price="99000">
+
+                <div class="product-photo">
+                    <img src="image/Cute Pastel Pink Fluffy Mini Shoulder Bag 🎀✨.jpg"
+                         alt="Tas mini">
+                </div>
+
+                <div class="product-info">
+                    <p class="category">FASHION</p>
+                    <h3>Tas Mini</h3>
+
+                    <div class="product-bottom">
+                        <strong>Rp99.000</strong>
+                        <button class="add-btn" data-id="3">
+                            + Tambah
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card"
+                data-name="Headphone Wireless"
+                data-category="gadget"
+                data-price="180000">
+
+                <div class="product-photo">
+                    <img src="image/iphone 18.jpg"
+                         alt="Headphone">
+                </div>
+
+                <div class="product-info">
+                    <p class="category">GADGET</p>
+                    <h3>Headphone Wireless</h3>
+
+                    <div class="product-bottom">
+                        <strong>Rp180.000</strong>
+                        <button class="add-btn" data-id="4">
+                            + Tambah
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card"
+                data-name="Case Handphone"
+                data-category="gadget"
+                data-price="45000">
+
+                <div class="product-photo">
+                    <img src="image/𖥻 ׁ ׅ phone cases ! ׁ ׅ.jpg"
+                         alt="Case handphone">
+                </div>
+
+                <div class="product-info">
+                    <p class="category">GADGET</p>
+                    <h3>Case Handphone</h3>
+
+                    <div class="product-bottom">
+                        <strong>Rp45.000</strong>
+                        <button class="add-btn" data-id="5">
+                            + Tambah
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card"
+                data-name="Botol Minum"
+                data-category="lainnya"
+                data-price="55000">
+
+                <div class="product-photo">
+                    <img src="image/bottle.jpg"
+                         alt="Botol minum">
+                </div>
+
+                <div class="product-info">
+                    <p class="category">LAINNYA</p>
+                    <h3>Botol Minum</h3>
+
+                    <div class="product-bottom">
+                        <strong>Rp55.000</strong>
+                        <button class="add-btn" data-id="6">
+                            + Tambah
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="emptyMessage" hidden>
+            Produk tidak ditemukan.
+        </p>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="promo" id="tentang">
+        <div>
+            <p class="eyebrow">TENTANG AKSARA</p>
+            <h2>Detail kecil, gaya lebih maksimal.</h2>
+
+            <p>
+                ANNA adalah toko online aksesoris yang
+                menyediakan berbagai pilihan produk untuk
+                menunjang penampilan dan kebutuhan sehari-hari.
+            </p>
+        </div>
+
+        <div class="promo-mark">A<span>.</span></div>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="section contact" id="kontak">
+        <p class="eyebrow">ADA YANG INGIN DITANYAKAN?</p>
+        <h2>Hubungi Kami</h2>
+
+        <form id="contactForm">
+            <input type="text" id="customerName"
+                   placeholder="Nama kamu" required>
+
+            <input type="email" id="customerEmail"
+                   placeholder="Email kamu" required>
+
+            <textarea id="customerMessage"
+                      placeholder="Tulis pesan..."
+                      rows="4" required></textarea>
+ 
+            <button type="submit" class="primary-btn">
+                Kirim Pesan
+            </button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <a class="logo" href="#home">ANNA<span>.</span></a>
+    <p>© 2026 ANNA Accessories.</p>
+</footer>
+
+<!-- KERANJANG -->
+<div class="cart-backdrop" id="cartBackdrop"></div>
+
+<aside class="cart-panel" id="cartPanel">
+    <div class="cart-heading">
+        <h2>Keranjang Belanja</h2>
+        <button id="closeCart" class="close-btn">×</button>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+        <p class="cart-empty">Keranjang masih kosong.</p>
+    </div>
+
+    <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">Rp0</strong>
+    </div>
+
+    <button class="primary-btn checkout-btn"
+            id="checkoutButton">
+        Checkout
+    </button>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+</body>
+</html>
